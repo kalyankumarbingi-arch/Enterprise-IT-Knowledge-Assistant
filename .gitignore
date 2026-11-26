@@ -1,0 +1,41 @@
+# Virtual Environment
+rag_env/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Private documents and data
+DATA/
+uploads/
+uploaded_files/
+VECTORSTORE/
+
+# Backups
+BACKUP_BEFORE_EMPLOYEE_ARCHIVE/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE settings
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+# Old app versions
+app_before_*.py
+
+# Allow safe environment template
+!.env.example
