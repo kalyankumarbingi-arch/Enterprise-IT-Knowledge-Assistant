@@ -1,16 +1,16 @@
-# 🔐 Enterprise IT Knowledge Assistant
+#  Enterprise IT Knowledge Assistant
 
 ### RAG-Based Generative AI Application
 
 An AI-powered knowledge assistant that helps employees retrieve information from company documents and personal PDF files using Retrieval-Augmented Generation (RAG).
 
-## 🚀 Project Overview
+##  Project Overview
 
 The Enterprise IT Knowledge Assistant is a web-based application developed using Python, Streamlit, LangChain, FAISS, and Groq LLM.
 
 It allows employees to ask questions about company policies, IT security documents, and their personal PDF files. The application retrieves relevant document content and generates contextual answers with source references.
 
-## ✨ Key Features
+##  Key Features
 
 ### 1. User Authentication
 - Separate Admin and Employee portals.
@@ -42,7 +42,7 @@ It allows employees to ask questions about company policies, IT security documen
 - Admin-controlled employee management.
 - Archived employee data retention and permanent deletion options.
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 | Category | Technologies |
 |---|---|
@@ -56,7 +56,7 @@ It allows employees to ask questions about company policies, IT security documen
 | PDF Processing | PyPDF |
 | Data Processing | Pandas, NumPy |
 
-## 🏗️ Project Architecture
+##  Project Architecture
 
 The application follows a Retrieval-Augmented Generation workflow:
 
@@ -79,7 +79,7 @@ The application follows a Retrieval-Augmented Generation workflow:
 
 Application screenshots are available in the `screenshots/` folder.
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 Enterprise-IT-Knowledge-Assistant/
@@ -114,7 +114,7 @@ Enterprise-IT-Knowledge-Assistant/
 └── .gitignore
 ```
 
-## ⚙️ Installation and Setup
+##  Installation and Setup
 
 ### Step 1: Clone the Repository
 
@@ -166,11 +166,11 @@ streamlit run app.py
 
 The application will open in your browser.
 
-## 🎯 Project Objective
+##  Project Objective
 
 The main objective of this project is to demonstrate how Generative AI and Retrieval-Augmented Generation can be used to build an enterprise document knowledge assistant with document retrieval, conversational question answering, and role-based access management.
 
-## 🔮 Future Enhancements
+##  Future Enhancements
 
 - Improve RAG response evaluation.
 - Add additional document formats.
@@ -178,12 +178,10 @@ The main objective of this project is to demonstrate how Generative AI and Retri
 - Improve retrieval accuracy.
 - Deploy the application to a cloud platform.
 
-## 👨‍💻 Author
+##  Author
 
 **Kalyan Kumar Bingi**
 
 - GitHub: [kalyankumarbingi-arch](https://github.com/kalyankumarbingi-arch)
 
----
 
-⭐ If you find this project interesting, feel free to explore the repository.
