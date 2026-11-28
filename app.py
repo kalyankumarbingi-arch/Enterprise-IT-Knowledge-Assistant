@@ -470,7 +470,171 @@ table td {
     color: #FFFFFF !important;
 }
 
+/* ==================================================
+   FINAL READABILITY OVERRIDES
+   Scoped to preserve the existing blue/white theme.
+   ================================================== */
+[data-testid="stMain"] p,
+[data-testid="stMain"] li,
+[data-testid="stMain"] label {
+    font-size: 17px !important;
+    line-height: 1.6 !important;
+}
+[data-testid="stMain"] h1 { font-size: 36px !important; }
+[data-testid="stMain"] h2 { font-size: 30px !important; }
+[data-testid="stMain"] h3 { font-size: 24px !important; }
+
+/* Keep the custom gradient header white. */
+[data-testid="stMain"] .app-header h1,
+[data-testid="stMain"] .app-header p,
+[data-testid="stMain"] .app-header * {
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+}
+
+/* Inputs and chat composer */
+[data-testid="stTextInput"] input,
+[data-testid="stTextArea"] textarea,
+[data-testid="stNumberInput"] input,
+[data-testid="stDateInput"] input,
+[data-testid="stTimeInput"] input,
+[data-testid="stChatInput"] textarea {
+    font-size: 17px !important;
+}
+
+/* Main-area buttons */
+[data-testid="stMain"] .stButton > button,
+[data-testid="stMain"] .stDownloadButton > button,
+[data-testid="stMain"] [data-testid="stFormSubmitButton"] > button {
+    font-size: 17px !important;
+}
+
+/* Chat answers/questions: readable text without changing card colors. */
+[data-testid="stChatMessage"] p,
+[data-testid="stChatMessage"] li {
+    font-size: 18px !important;
+    line-height: 1.7 !important;
+}
+
+/* Captions and helper text */
+[data-testid="stMain"] [data-testid="stCaptionContainer"],
+[data-testid="stMain"] small {
+    font-size: 15px !important;
+}
+
+/* Sidebar stays dark with white text; only size is adjusted here. */
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] span,
+[data-testid="stSidebar"] label,
+[data-testid="stSidebar"] small {
+    font-size: 16px !important;
+}
+[data-testid="stSidebar"] button {
+    font-size: 16px !important;
+}
+
 /* Keep the app footer readable */
+
+/* ==================================================
+   FINAL CONTROL CONTRAST FIX
+   ================================================== */
+/* All Streamlit buttons: blue background and white text. */
+.stButton > button,
+.stDownloadButton > button,
+[data-testid="stFormSubmitButton"] > button,
+[data-testid="stSidebar"] button {
+    background-color: #1677FF !important;
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+    border: 1px solid #1677FF !important;
+}
+.stButton > button *,
+.stDownloadButton > button *,
+[data-testid="stFormSubmitButton"] > button *,
+[data-testid="stSidebar"] button * {
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+}
+.stButton > button:hover,
+.stDownloadButton > button:hover,
+[data-testid="stFormSubmitButton"] > button:hover,
+[data-testid="stSidebar"] button:hover {
+    background-color: #0B5ED7 !important;
+    color: #FFFFFF !important;
+    border-color: #0B5ED7 !important;
+}
+
+/* Text, password, number, date, time and chat inputs. */
+[data-testid="stTextInput"] [data-baseweb="input"],
+[data-testid="stNumberInput"] [data-baseweb="input"],
+[data-testid="stDateInput"] [data-baseweb="input"],
+[data-testid="stTimeInput"] [data-baseweb="input"],
+[data-testid="stTextArea"] [data-baseweb="textarea"],
+[data-testid="stChatInput"] [data-baseweb="textarea"] {
+    background-color: #FFFFFF !important;
+    color: #172B4D !important;
+}
+[data-testid="stTextInput"] input,
+[data-testid="stNumberInput"] input,
+[data-testid="stDateInput"] input,
+[data-testid="stTimeInput"] input,
+[data-testid="stTextArea"] textarea,
+[data-testid="stChatInput"] textarea {
+    background-color: #FFFFFF !important;
+    color: #172B4D !important;
+    -webkit-text-fill-color: #172B4D !important;
+    caret-color: #172B4D !important;
+    opacity: 1 !important;
+}
+[data-testid="stTextInput"] input::placeholder,
+[data-testid="stNumberInput"] input::placeholder,
+[data-testid="stTextArea"] textarea::placeholder,
+[data-testid="stChatInput"] textarea::placeholder {
+    color: #718096 !important;
+    -webkit-text-fill-color: #718096 !important;
+    opacity: 1 !important;
+}
+/* Password visibility icon area remains readable. */
+[data-testid="stTextInput"] button {
+    background: #FFFFFF !important;
+    color: #172B4D !important;
+    border: 0 !important;
+}
+[data-testid="stTextInput"] button * {
+    color: #172B4D !important;
+    fill: #172B4D !important;
+    -webkit-text-fill-color: #172B4D !important;
+}
+
+/* ==================================================
+   BROWSER AUTOFILL FIX (Chrome / Edge)
+   Prevent saved email/password values from turning inputs dark.
+   ================================================== */
+[data-testid="stTextInput"] div[data-baseweb="input"] {
+    background: #FFFFFF !important;
+    background-color: #FFFFFF !important;
+}
+[data-testid="stTextInput"] input:-webkit-autofill,
+[data-testid="stTextInput"] input:-webkit-autofill:hover,
+[data-testid="stTextInput"] input:-webkit-autofill:focus,
+[data-testid="stTextInput"] input:-webkit-autofill:active,
+[data-testid="stNumberInput"] input:-webkit-autofill,
+[data-testid="stDateInput"] input:-webkit-autofill,
+[data-testid="stTimeInput"] input:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0 1000px #FFFFFF inset !important;
+    box-shadow: 0 0 0 1000px #FFFFFF inset !important;
+    -webkit-text-fill-color: #172B4D !important;
+    caret-color: #172B4D !important;
+    background-color: #FFFFFF !important;
+    color: #172B4D !important;
+    transition: background-color 9999s ease-out 0s !important;
+}
+[data-testid="stTextInput"] input:autofill {
+    box-shadow: 0 0 0 1000px #FFFFFF inset !important;
+    -webkit-text-fill-color: #172B4D !important;
+    background-color: #FFFFFF !important;
+    color: #172B4D !important;
+}
 </style>
 """, unsafe_allow_html=True)
 

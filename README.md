@@ -166,7 +166,22 @@ streamlit run app.py
 
 The application will open in your browser.
 
-##  Project Objective
+## Docker Setup
+
+Build:
+
+docker build -t enterprise-it-rag-cpu:latest .
+
+Run:
+
+docker run -d --restart unless-stopped --name enterprise-rag --env-file .env -p 8502:8501 enterprise-it-rag-cpu:latest
+
+Open:
+
+http://localhost:8502
+
+## 🎯 Project Objective
+a81eab6 (Add Docker CPU deployment and update application)
 
 The main objective of this project is to demonstrate how Generative AI and Retrieval-Augmented Generation can be used to build an enterprise document knowledge assistant with document retrieval, conversational question answering, and role-based access management.
 
